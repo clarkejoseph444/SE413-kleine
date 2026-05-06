@@ -41,3 +41,5 @@
 *.dwo
 
 build/
+/.vs/SE413-kleine/v17
+/.vs
